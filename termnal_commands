@@ -1,0 +1,11 @@
+pwd        # show current directory
+ls         # list files
+cd folder  # change directory
+cd ..      # go back
+mkdir test # create folder
+touch file.txt # create file
+rm file.txt    # delete file
+python file.py # run python file
+
+
+
